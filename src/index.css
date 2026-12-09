@@ -1,19 +1,20 @@
 :root {
-  --bg: #f1f5f9;
-  --surface: #ffffff;
-  --border: #e2e8f0;
-  --text: #0f172a;
-  --text-muted: #64748b;
-  --primary: #2563eb;
-  --primary-hover: #1d4ed8;
-  --danger: #dc2626;
-  --danger-bg: #fef2f2;
-  --danger-hover: #fee2e2;
-  --edit-bg: #eff6ff;
-  --edit-hover: #dbeafe;
+  --bg: #0b0f19;
+  --surface: #111827;
+  --surface-elevated: #1e293b;
+  --border: #1f2937;
+  --text: #f1f5f9;
+  --text-muted: #94a3b8;
+  --primary: #3b82f6;
+  --primary-hover: #2563eb;
+  --danger: #f87171;
+  --danger-bg: rgba(239, 68, 68, 0.14);
+  --danger-hover: rgba(239, 68, 68, 0.24);
+  --edit-bg: rgba(59, 130, 246, 0.14);
+  --edit-hover: rgba(59, 130, 246, 0.24);
   --success: #16a34a;
   --radius: 12px;
-  --shadow: 0 4px 20px rgba(15, 23, 42, 0.06);
+  --shadow: 0 8px 28px rgba(0, 0, 0, 0.45);
 }
 
 * {
@@ -111,6 +112,8 @@ body {
 .search-box input {
   width: 100%;
   padding: 9px 12px 9px 38px;
+  background: var(--bg);
+  color: var(--text);
   border: 1px solid var(--border);
   border-radius: 8px;
   font-size: 0.925rem;
@@ -169,13 +172,13 @@ body {
 }
 
 .btn-secondary {
-  background: #fff;
+  background: var(--surface-elevated);
   color: var(--text);
   border-color: var(--border);
 }
 
 .btn-secondary:hover:not(:disabled) {
-  background: var(--bg);
+  background: #273449;
 }
 
 .table-wrapper {
@@ -194,7 +197,7 @@ body {
   text-transform: uppercase;
   letter-spacing: 0.03em;
   color: var(--text-muted);
-  background: #f8fafc;
+  background: #0f172a;
   padding: 12px 20px;
   border-bottom: 1px solid var(--border);
 }
@@ -211,7 +214,7 @@ body {
 }
 
 .student-table tbody tr:hover {
-  background: #f8fafc;
+  background: rgba(255, 255, 255, 0.03);
 }
 
 .id-badge {
@@ -330,8 +333,8 @@ body {
 .modal-backdrop {
   position: fixed;
   inset: 0;
-  background: rgba(15, 23, 42, 0.45);
-  backdrop-filter: blur(2px);
+  background: rgba(0, 0, 0, 0.7);
+  backdrop-filter: blur(4px);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -386,7 +389,7 @@ body {
 .form-error {
   background: var(--danger-bg);
   color: var(--danger);
-  border: 1px solid #fecaca;
+  border: 1px solid rgba(239, 68, 68, 0.35);
   padding: 10px 12px;
   border-radius: 8px;
   font-size: 0.875rem;
@@ -410,6 +413,8 @@ body {
 
 .form-group input {
   padding: 10px 12px;
+  background: var(--bg);
+  color: var(--text);
   border: 1px solid var(--border);
   border-radius: 8px;
   font-size: 0.95rem;
@@ -478,10 +483,10 @@ body {
 }
 
 .image-upload-box {
-  border: 1px dashed var(--border);
+  border: 1px dashed #334155;
   border-radius: 10px;
   padding: 12px;
-  background: #f8fafc;
+  background: var(--bg);
 }
 
 .upload-trigger {
@@ -542,12 +547,12 @@ body {
 }
 
 .btn-print {
-  background: #f0f9ff;
-  color: #0369a1;
+  background: rgba(56, 189, 248, 0.14);
+  color: #38bdf8;
 }
 
 .btn-print:hover {
-  background: #e0f2fe;
+  background: rgba(56, 189, 248, 0.24);
 }
 
 /* Auth Page */
@@ -610,9 +615,9 @@ body {
 }
 
 .auth-tab.active {
-  background: var(--surface);
-  color: var(--primary);
-  box-shadow: 0 1px 4px rgba(15, 23, 42, 0.08);
+  background: var(--surface-elevated);
+  color: #60a5fa;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.25);
 }
 
 .auth-form {
@@ -640,9 +645,9 @@ body {
 }
 
 .form-info {
-  background: #eff6ff;
-  color: #1d4ed8;
-  border: 1px solid #bfdbfe;
+  background: rgba(59, 130, 246, 0.14);
+  color: #93c5fd;
+  border: 1px solid rgba(59, 130, 246, 0.35);
   padding: 10px 12px;
   border-radius: 8px;
   font-size: 0.875rem;
